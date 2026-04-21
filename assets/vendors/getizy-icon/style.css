@@ -1,0 +1,159 @@
+@font-face {
+  font-family: 'icomoon';
+  src:  url('fonts/icomoon.eot?t3auju');
+  src:  url('fonts/icomoon.eot?t3auju#iefix') format('embedded-opentype'),
+    url('fonts/icomoon.ttf?t3auju') format('truetype'),
+    url('fonts/icomoon.woff?t3auju') format('woff'),
+    url('fonts/icomoon.svg?t3auju#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-Star:before {
+  content: "\e91f";
+}
+.icon-profile-user:before {
+  content: "\e91e";
+}
+.icon-Star-two:before {
+  content: "\e91d";
+}
+.icon-left-arrow:before {
+  font-family: "Font Awesome 6 Free";  /* Font Awesome font name */
+    font-weight: 900;                    /* 900 = solid style */
+    content: "\f060";  
+}
+.icon-right-arrow:before {
+   font-family: "Font Awesome 6 Free";  /* Font Awesome font name */
+    font-weight: 900;                    /* 900 = solid style */
+    content: "\f061"; 
+}
+.icon-sec-icon:before {
+  font-family: "Font Awesome 6 Free";  /* Font Awesome font name */
+    font-weight: 900;                    /* 900 = solid style */
+    content: "\f0c8";  
+}
+.icon-quote:before {
+  font-family: "Font Awesome 6 Free";  /* Font Awesome font name */
+    font-weight: 900;                    /* 900 = solid style */
+    content: "\f10d";  
+}
+.icon-user-1:before {
+  font-family: "Font Awesome 6 Free";  /* must match the Font Awesome font name you loaded */
+    font-weight: 900;                    /* 900 = solid style */
+    content: "\f007";   
+}
+.icon-address-book-2:before {
+  font-family: "Font Awesome 6 Free";  /* Font Awesome font name */
+    font-weight: 900;                    /* 900 = solid style */
+    content: "\f0c0";  
+}
+.icon-bubble-chat-1:before {
+  content: "\e901";
+}
+.icon-expartise:before {
+  content: "\e903";
+}
+.icon-group-1:before {
+  content: "\e904";
+}
+.icon-Group:before {
+  content: "\e905";
+}
+.icon-growth-1:before {
+  font-family: "Font Awesome 6 Free";  /* Font Awesome font name */
+    font-weight: 900;                    /* 900 = solid style */
+    content: "\f4c1"; 
+}
+.icon-growth-2:before {
+  font-family: "Font Awesome 6 Brands";  /* Brands font family */
+    font-weight: 400;                      /* Brands icons usually use 400 */
+    content: "\f36f";  
+}
+.icon-growth-3:before {
+  content: "\e908";
+}
+.icon-high-quality-1:before {
+  content: "\e909";
+}
+.icon-idea-1:before {
+  font-family: "Font Awesome 6 Free";  /* the Font Awesome font name */
+    font-weight: 900;                    /* 900 = solid style */
+    content: "\f0eb"; 
+}
+.icon-listen:before {
+  content: "\e90c";
+}
+.icon-location:before {
+   font-family: "Font Awesome 6 Free";  /* Font Awesome font name */
+    font-weight: 900;                    /* 900 = solid style */
+    content: "\f3c5";  
+}
+.icon-phone-1:before {
+  font-family: "Font Awesome 6 Free"; /* match the FA font you loaded */
+    font-weight: 900;                   /* 900 = solid style */
+    content: "\f2a0";
+}
+.icon-Polygon-39:before {
+  font-family: "Font Awesome 6 Free";  /* Font Awesome font name */
+    font-weight: 900;                    /* 900 = solid style */
+    content: "\f04b";  
+}
+.icon-rating-2:before {
+  content: "\e910";
+}
+.icon-research-2:before {
+  content: "\e911";
+}
+.icon-Search:before {
+  font-family: "Font Awesome 6 Free";  /* or the correct family name you included */
+    font-weight: 900; 
+  content: "\f002";
+}
+.icon-software-2:before {
+  font-family: "Font Awesome 6 Free";  /* Font Awesome font name */
+    font-weight: 900;                    /* 900 = solid style */
+    content: "\f5bd"; 
+}
+.icon-Star-3:before {
+  font-family: "Font Awesome 6 Free";  /* Font Awesome font name */
+    font-weight: 900;                    /* 900 = solid style */
+    content: "\f005";
+}
+.icon-team-2:before {
+  content: "\e915";
+}
+.icon-user-experience-1:before {
+  font-family: "Font Awesome 6 Free";  /* Font Awesome font name */
+    font-weight: 900;                    /* 900 = solid style */
+    content: "\f54e";  
+}
+.icon-vector-1:before {
+  font-family: "Font Awesome 6 Free";  /* Font Awesome font name */
+    font-weight: 900;                    /* 900 = solid style */
+    content: "\f247"; 
+}
+.icon-verified-2:before {
+  content: "\e918";
+}
+.icon-world:before {
+  font-family: "Font Awesome 6 Free";  /* Font Awesome font name */
+    font-weight: 900;                    /* 900 = solid style */
+    content: "\f0e0";  
+}
